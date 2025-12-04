@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Java
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.war
+*.ear
+*.nar
+.gradle/
+build/
+out/
+target/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+*.local
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Process ID files
+tmp/
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iml
+.project
+.classpath
+.settings/
+
+# Test coverage
+coverage/
+*.lcov
+.nyc_output/

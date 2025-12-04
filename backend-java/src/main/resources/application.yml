@@ -1,0 +1,23 @@
+server:
+  port: 5000
+  address: 127.0.0.1
+
+spring:
+  application:
+    name: stream-backend
+
+# Cloudflare Stream 설정 (.env 파일에서 로드)
+cloudflare:
+  account-id: ${CLOUDFLARE_ACCOUNT_ID}
+  api-token: ${CLOUDFLARE_API_TOKEN}
+  webhook-secret: ${CF_STREAM_WEBHOOK_SECRET}
+
+# CORS 설정 (쉼표로 구분)
+cors:
+  allowed-origins: http://localhost:5173,http://localhost:4173
+
+# 로깅
+logging:
+  level:
+    root: INFO
+    com.bgfoo.stream: DEBUG
